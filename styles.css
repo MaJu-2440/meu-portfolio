@@ -64,19 +64,27 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1rem;
-    text-align: right;
-    padding: 1rem 2rem;
+    text-align: center;
+}
+
+.nav_links ul li {
+    padding: 0.5rem 0;
+    transition: color 0.3s ease-in-out;
+    min-width: 150px;
+}
+
+.nav_links ul li:hover {
+    cursor: pointer;
+    background-color: var(--secondary-color);
 }
 
 .nav_links ul li a {
     color: var(--text-color);
     font-weight: 500;
-    transition: color 0.3s;
 }
 
-.nav_links ul li a:hover {
-    color: var(--secondary-color);
+.nav_links ul li:hover a {
+    color: var(--primary-color);
 }
 
 .hero {
@@ -84,12 +92,12 @@ header {
     padding: 3rem 1rem 2rem;
 }
 
-.hero h1 {
+.hero h2 {
     font-size: var(--size-large);
     font-family: 'Epilogue', sans-serif;
 }
 
-.hero h2 {
+.hero h1 {
     font-size: var(--size-xlarge);
     font-family: 'Epilogue', sans-serif;
     color: var(--accent-color);
