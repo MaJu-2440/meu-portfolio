@@ -84,12 +84,12 @@ header {
     padding: 3rem 1rem 2rem;
 }
 
-.hero h1 {
+.hero h2 {
     font-size: var(--size-large);
     font-family: 'Epilogue', sans-serif;
 }
 
-.hero h2 {
+.hero h1 {
     font-size: var(--size-xlarge);
     font-family: 'Epilogue', sans-serif;
     color: var(--accent-color);
